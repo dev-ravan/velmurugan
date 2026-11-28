@@ -256,7 +256,7 @@ export function Projects() {
       id="projects"
       title="Featured Projects"
       alt
-      intro="Preview images are placeholders until project screenshots are available."
+      {/* intro="Preview images are placeholders until project screenshots are available." */}
     >
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((p, i) => {
